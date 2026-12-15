@@ -280,7 +280,7 @@ const PAGE: &str = r#"<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>Conectar __LABEL__ · TRVideos</title>
+<title>Conectar __LABEL__ · Nebula</title>
 <style>
   :root { color-scheme: dark; }
   * { box-sizing: border-box; }
@@ -319,7 +319,7 @@ const PAGE: &str = r#"<!doctype html>
 </head>
 <body>
 <main>
-  <div class="brand"><span class="dot"></span>TRVideos · TV</div>
+  <div class="brand"><span class="dot"></span>Nebula</div>
   <h1>Conectar __LABEL__</h1>
   <p class="sub">Pega aquí tu clave y se guardará <strong>solo en el TV</strong>, sin pasar por ninguna nube.</p>
   <label for="key">API key</label>

@@ -436,7 +436,7 @@ pub fn resolve_lazy_url(url: &str) -> Result<String, String> {
         }
         let response = client
             .get(&current)
-            .header("User-Agent", "TRVideos/0.1")
+            .header("User-Agent", "Nebula/0.1")
             .send()
             .map_err(|_| "no pude abrir el enlace de reproducción del proveedor".to_string())?;
         let code = response.status();
@@ -712,7 +712,7 @@ fn fetch_range(upstream: &str, offset: u64, size: usize) -> Result<Fetched, Fetc
     let response = client
         .get(upstream)
         .header("Range", format!("bytes={offset}-{end}"))
-        .header("User-Agent", "TRVideos/0.1")
+        .header("User-Agent", "Nebula/0.1")
         .send();
 
     let response = match response {
@@ -1492,7 +1492,7 @@ mod tests {
             match client
                 .get(&url)
                 .header("Range", range)
-                .header("User-Agent", "TRVideos/0.1")
+                .header("User-Agent", "Nebula/0.1")
                 .send()
             {
                 Ok(response) => println!(

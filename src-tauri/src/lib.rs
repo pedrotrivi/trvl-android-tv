@@ -1,4 +1,4 @@
-//! Núcleo del backend de TRVideos móvil.
+//! Núcleo del backend de Nebula móvil.
 //!
 //! `run()` monta la app Tauri v2 y registra los comandos que consume el
 //! frontend. En Android este crate se compila como `staticlib`/`cdylib` y
@@ -294,7 +294,7 @@ async fn probe_stream(url: &str) -> Result<(), ProbeFailure> {
     let response = client
         .get(url)
         .header(reqwest::header::RANGE, "bytes=0-63")
-        .header(reqwest::header::USER_AGENT, "TRVideos/0.1")
+        .header(reqwest::header::USER_AGENT, "Nebula/0.1")
         .send()
         .await
         .map_err(|err| {

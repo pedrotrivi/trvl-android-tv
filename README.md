@@ -1,4 +1,4 @@
-# TRVL Android TV
+# Nebula
 
 Reproductor personal para Android TV. Sirve para ver en el televisor las copias que ya tienes: archivos en local o enlaces de tu propia nube.
 

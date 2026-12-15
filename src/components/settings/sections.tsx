@@ -1472,7 +1472,7 @@ export function AboutSection() {
     <section>
       <SectionHeader
         title="Acerca de"
-        description="TRVideos: reproductor 4K HDR con Media3/ExoPlayer, catálogo TMDB y resolución de magnets vía AllDebrid, Real-Debrid o TorBox."
+        description="Nebula: reproductor 4K HDR con Media3/ExoPlayer, catálogo TMDB y resolución de magnets vía AllDebrid, Real-Debrid o TorBox."
       />
 
       <Card>
